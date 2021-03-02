@@ -1,1 +1,1 @@
-Welcome to the MS_Fogger wiki!
+Haha. Head out to How It Works page!
