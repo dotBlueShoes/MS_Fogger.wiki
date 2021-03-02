@@ -17,6 +17,9 @@ Editing Dependent fogs requires use of **"S:FogDefinitions"** to first specify a
 Simply use existing or specify new element in **"S:FogDefinitions"** list to reference them in **"S:MappedFogDefinitions"** list.
 By using the **"S:MappedFogDefinitions"** list you're able to specify at what biome and at what y-level certain fog appears.
 
+The syntax for **"S:MappedFogDefinitions"** is:
+{ Mod/Vanilla:BiomeName } { Y-Level-Up } { **"S:FogDefinitions"** }
+
 #As of for now the y-levels of same named biomes in list must be specified descending in order to make them work properly. This will be fixed soon.
 
 ## Note That
