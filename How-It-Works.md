@@ -14,7 +14,7 @@ _Remember to include all the needed values and watch out for typos._
 
 ### Dependent Fog
 Editing Dependent fogs requires use of **"S:FogDefinitions"** to first specify a shortcut that later can be used in **"S:MappedFogDefinitions"** list.
-Simply use existing or specify new element in **"S:FogDefinitions"** list to reference them in **"S:MappedFogDefinitions"** list.
+Simply use existing or specify new element in **"S:FogDefinitions"** list to reference it in **"S:MappedFogDefinitions"** list.
 By using the **"S:MappedFogDefinitions"** list you're able to specify at what biome and at what y-level certain fog appears.
 
 The syntax for **"S:MappedFogDefinitions"** is:
