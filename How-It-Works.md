@@ -1,4 +1,4 @@
-## Welcome in Fogger wikipage.
+## Fogger How It Works.
 These are the things u can do using fogger:
 - Change where the fog starts and ends globally.
 - Change where the fog starts and ends for every biome and world's y-level.
