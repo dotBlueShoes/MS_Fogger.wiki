@@ -1,1 +1,2 @@
-Haha. Head out to How It Works page!
+## Welcome in Fogger Wiki.
+Head out to How It Works page!
